@@ -1,0 +1,29 @@
+---
+uid: ExcelChart.GetDataLabelsRange
+description: ExcelChart.GetDataLabelsRange
+---
+
+# ExcelChart\.GetDataLabelsRange Method
+
+Returns the range of cells for a "Label Contains: " "Value from Cells" option in the labels\.
+Note that for this to work, you also need to use the string \[CELLRANGE\] in the label definition\.
+
+
+## Syntax
+
+**Namespace:** [FlexCel.Core](../index.md)
+
+<pre><code class="lang-cs hljs">public abstract <a href="../TDataLabelsRange/index.md">TDataLabelsRange</a> GetDataLabelsRange(Int32 chartIndex, Int32 seriesIndex)</code></pre>
+
+## Parameters
+
+|<->|Parameter|Type|Description|
+|---|---|---|---|
+||**chartIndex**|Int32|Index of the chart \(1 based\)\. Must be bigger than 0 and less\-or\-equal than [SubchartCount](SubchartCount.md)|
+||**seriesIndex**|Int32|Index of the series in the chart \(1 based\)\. Must be bigger than 0 and less\-or\-equal than [SeriesInSubchart](SeriesInSubchart.md)|
+
+
+## See also
+
+* [ExcelChart](../ExcelChart/index.md)
+

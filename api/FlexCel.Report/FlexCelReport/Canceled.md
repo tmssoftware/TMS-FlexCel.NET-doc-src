@@ -1,0 +1,21 @@
+---
+uid: FlexCelReport.Canceled
+description: FlexCelReport.Canceled
+---
+
+# FlexCelReport\.Canceled Property
+
+If true the report has been canceled with [Cancel](Cancel.md) method\.
+You can't set this variable to false, and setting it true is the same as calling [Cancel](Cancel.md)\.
+
+
+## Syntax
+
+**Namespace:** [FlexCel.Report](../index.md)
+
+<pre><code class="lang-cs hljs">public Boolean Canceled { get; set; }</code></pre>
+
+## See also
+
+* [FlexCelReport](../FlexCelReport/index.md)
+

@@ -1,0 +1,40 @@
+---
+uid: TChartDropBars
+description: TChartDropBars
+---
+
+# TChartDropBars Class
+
+Information about a Drop Bar\.
+
+
+## Syntax
+
+**Namespace:** [FlexCel.Core](../index.md)
+
+<pre><code class="lang-cs hljs">public class TChartDropBars: ICloneable</code></pre>
+
+## Constructors
+
+|Name|Description|
+|---|---|
+|[TChartDropBars](TChartDropBars.md)|Creates a new TChartDropBars instance\.<br />|
+
+
+## Methods
+
+|Name|Description|
+|---|---|
+|[Clone](Clone.md)|Returns a deep copy of this object\.<br />|
+
+
+## Properties
+
+|Name|Description|
+|---|---|
+|[DownBar](DownBar.md)|The data for the down drop bar\.<br />|
+|[DropLines](DropLines.md)|Line style for the drop lines if they exist, null otherwise\.<br />|
+|[HiLoLines](HiLoLines.md)|Line style for the High\-Low lines if they exist, null otherwise\.<br />|
+|[UpBar](UpBar.md)|The data for the up drop bar\.<br />|
+
+

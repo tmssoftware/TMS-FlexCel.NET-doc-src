@@ -1,0 +1,31 @@
+---
+uid: FlexCelDataFormats
+description: FlexCelDataFormats
+---
+
+# FlexCelDataFormats Class
+
+Excel formats to copy/paste to/from the clipboard
+
+## Syntax
+
+**Namespace:** [FlexCel.Core](../index.md)
+
+<pre><code class="lang-cs hljs">public static class FlexCelDataFormats</code></pre>
+
+## Fields
+
+|Name|Description|
+|---|---|
+|[Excel97](Excel97.md)|Native Excel 97/2003 Format \(xls\)\.<br />|
+|[Html](Html.md)|Clipboard html\.<br />|
+|[UnicodeText](UnicodeText.md)|Unicode text\.<br />|
+
+
+## Methods
+
+|Name|Description|
+|---|---|
+|[GetString](GetString.md)|Returns the string used for a specific FlexCelClipboard&#8203;Format\.&#8203;<br />|
+
+

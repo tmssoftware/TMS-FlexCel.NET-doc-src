@@ -1,0 +1,25 @@
+---
+uid: FlexCelReportProgress
+description: FlexCelReportProgress
+---
+
+# FlexCelReportProgress Class
+
+Indicates how much of the report has been generated\.
+
+
+## Syntax
+
+**Namespace:** [FlexCel.Report](../index.md)
+
+<pre><code class="lang-cs hljs">public class FlexCelReportProgress</code></pre>
+
+## Properties
+
+|Name|Description|
+|---|---|
+|[Counter](Counter.md)|A meaningless counter that is increased from time to time\. It is not possible to know what is the final count\.<br />|
+|[Phase](Phase.md)|Phase of the report\.<br />|
+|[Sheet](Sheet.md)|The Sheet we are working on\.<br />|
+
+

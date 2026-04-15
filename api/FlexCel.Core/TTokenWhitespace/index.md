@@ -1,0 +1,32 @@
+---
+uid: TTokenWhitespace
+description: TTokenWhitespace
+---
+
+# TTokenWhitespace Class
+
+Whitespace like " "\. This is not used in calculation, but it is use by Excel to show the formula as it was entered\.
+
+
+## Syntax
+
+**Namespace:** [FlexCel.Core](../index.md)
+
+<pre><code class="lang-cs hljs">public class TTokenWhitespace: <a href="../TToken/index.md">TToken</a></code></pre>
+
+## Constructors
+
+|Name|Description|
+|---|---|
+|[TTokenWhitespace](TTokenWhitespace.md)|Creates a new whitespace token\.<br />|
+
+
+## Properties
+
+|Name|Description|
+|---|---|
+|[Character](Character.md)|Character used in the whitespace\.<br />|
+|[Position](Position.md)|Position of the whitespace\.<br />|
+|[WhitespaceCount](WhitespaceCount.md)|Number of whitespace characters in this token\.<br />|
+
+

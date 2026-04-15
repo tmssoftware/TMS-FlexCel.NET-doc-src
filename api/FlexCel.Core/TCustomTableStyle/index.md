@@ -1,0 +1,38 @@
+---
+uid: TCustomTableStyle
+description: TCustomTableStyle
+---
+
+# TCustomTableStyle Class
+
+Represents a custom table style\.
+
+
+## Syntax
+
+**Namespace:** [FlexCel.Core](../index.md)
+
+<pre><code class="lang-cs hljs">public class TCustomTableStyle</code></pre>
+
+## Methods
+
+|Name|Description|
+|---|---|
+|[Clone](Clone.md)|Returns a deep copy of this object\.<br />|
+|[CreateSection](CreateSection.md)|Initializes a section to all empty values\. You need to call this method before setting element values\.<br />IF the section already existed, this method will clear all values on it\.<br />|
+|[DeleteSection](DeleteSection.md)|Deletes a section and sets it to nulls\.<br />|
+|[Equals](Equals.md)|Returns true if obj has the same data as this object\.<br />|
+|[GetHashCode](GetHashCode.md)|Returns the hash code of the object\.<br />|
+
+
+## Properties
+
+|Name|Description|
+|---|---|
+|[CanBeUsedAsPivot&#8203;Table](CanBeUsedAsPivotTable.md)|If true, then this table style can be used in pivot tables\.<br />|
+|[CanBeUsedAsTable](CanBeUsedAsTable.md)|If true, then this table style can be used in normal tables\.<br />|
+|[Name](Name.md)|Name of the custom table style\.<br />|
+|[SectionCount](SectionCount.md)|This returns the number of sections possible, and it is the same as the highest value of [TTableStyleType](../TTableStyleType.md)\.<br />Note that many of the sections can be null, meaning there is no format applied to them\.<br />|
+|[this\[\]](this.md)|Returns the format for a given section of the table\.<br />If the value is null, this means no format is applied to that section\.<br />|
+
+

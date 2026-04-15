@@ -1,0 +1,28 @@
+---
+uid: XlsChart.SetSeries
+description: XlsChart.SetSeries
+---
+
+# XlsChart\.SetSeries Method
+
+Sets a Series value\. Note that for xlsx charts, this will change the \*\*data range\*\* and the \*\*options\*\* of the series\. If you only want to change the data range, pass null options to the method\.
+
+
+## Syntax
+
+**Namespace:** [FlexCel.XlsAdapter](../index.md)
+
+<pre><code class="lang-cs hljs">public override void SetSeries(Int32 index, <a href="../../FlexCel.Core/ChartSeries/index.md">ChartSeries</a> value)</code></pre>
+
+## Parameters
+
+|<->|Parameter|Type|Description|
+|---|---|---|---|
+||**index**|Int32|Index of the series to set\.\(1 based\)|
+||**value**|[ChartSeries](../../FlexCel.Core/ChartSeries/index.md)|Series definition\.|
+
+
+## See also
+
+* [XlsChart](../XlsChart/index.md)
+

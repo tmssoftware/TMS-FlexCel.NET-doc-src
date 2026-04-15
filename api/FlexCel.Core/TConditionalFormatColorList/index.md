@@ -1,0 +1,36 @@
+---
+uid: TConditionalFormatColorList
+description: TConditionalFormatColorList
+---
+
+# TConditionalFormatColorList Class
+
+A list of conditional value colors\.
+
+
+## Syntax
+
+**Namespace:** [FlexCel.Core](../index.md)
+
+<pre><code class="lang-cs hljs">public class TConditionalFormatColorList</code></pre>
+
+## Methods
+
+|Name|Description|
+|---|---|
+|[Add](Add.md)|Adds a color to the list\.<br />|
+|[Clear](Clear.md)|Clears the list\.<br />|
+|[Clone](Clone.md)|Returns a deep copy of the list of value objects\.<br />|
+|[CopyFrom](CopyFrom.md)|Copies the values from other list\. If this list has values, they will be deleted\.<br />|
+|[Equals](Equals.md)|Returns true if both lists are the same\.<br />|
+|[GetHashCode](GetHashCode.md)|Returns a hashcode for the list\.<br />|
+
+
+## Properties
+
+|Name|Description|
+|---|---|
+|[Count](Count.md)|Returns the count of objects in the list\.<br />|
+|[this\[\]](this.md)|Returns the color at position index\.<br />|
+
+

@@ -1,0 +1,47 @@
+---
+uid: TFlxFont
+description: TFlxFont
+---
+
+# TFlxFont Class
+
+Encapsulation of an Excel Font\.
+
+
+## Syntax
+
+**Namespace:** [FlexCel.Core](../index.md)
+
+<pre><code class="lang-cs hljs">public class TFlxFont: ICloneable</code></pre>
+
+## Constructors
+
+|Name|Description|
+|---|---|
+|[TFlxFont](TFlxFont.md)|**Overloaded<br />**  [TFlxFont](TFlxFont.md#tflxfonttflxfont)<br />  [TFlxFont\(String, Int32\)](TFlxFont.md#tflxfonttflxfontstring-int32)<br />|
+
+
+## Methods
+
+|Name|Description|
+|---|---|
+|[Clone](Clone.md)|Returns a deep copy of the font\.<br />|
+|[CopyTo](CopyTo.md)|Copies this font information to other font object\.<br />|
+|[Equals](Equals.md)|Returns true if a font has is the same as the current\.<br />|
+|[GetHashCode](GetHashCode.md)|Hash code of the font\.<br />|
+
+
+## Properties
+
+|Name|Description|
+|---|---|
+|[CharSet](CharSet.md)|Character set\. \(see Windows API LOGFONT structure\)|
+|[Color](Color.md)|Color of the font\.<br />|
+|[Family](Family.md)|Font family, \(see Windows API LOGFONT structure\)\.<br />|
+|[Name](Name.md)|Font name\. \(For example, "Arial"\)\. **Important:** When using Excel 2007, if [Scheme](Scheme.md) is different from "None", the font scheme takes precedence over the name\. If for example Name = "Arial" but Scheme is Major and the major font is Calibri, the font will use Calibri\.<br />|
+|[Scheme](Scheme.md)|Font scheme\. This only applies to Excel 2007\. Note that this property takes over other properties like font name: If the scheme is for example "Major" and the theme has a Major font defined as calibri, then the font will be Calibri no matter if you change the font name\.<br /><br />To manually change the font name, make sure to set `Scheme = TFontScheme.None`|
+|[Size20](Size20.md)|Height of the font \(in units of 1/20th of a point\)\. A Size20 = 200 means 10 points\.<br />|
+|[Style](Style.md)|Style of the font, such as bold or italics\. Underline is a different option\.<br />|
+|[Underline](Underline.md)|Underline type\.<br />|
+
+

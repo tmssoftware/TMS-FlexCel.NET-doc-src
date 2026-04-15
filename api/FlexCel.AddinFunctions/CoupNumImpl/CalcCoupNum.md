@@ -1,0 +1,30 @@
+---
+uid: CoupNumImpl.CalcCoupNum
+description: CoupNumImpl.CalcCoupNum
+---
+
+# CoupNumImpl\.CalcCoupNum Method
+
+See Excel docs for description of this function\.
+
+
+## Syntax
+
+**Namespace:** [FlexCel.AddinFunctions](../index.md)
+
+<pre><code class="lang-cs hljs">public static Double CalcCoupNum(DateTime SettlementDate, DateTime MaturityDate, Double Frequency, <a href="../TDayCountBasis.md">TDayCountBasis</a> Basis)</code></pre>
+
+## Parameters
+
+|<->|Parameter|Type|Description|
+|---|---|---|---|
+||**SettlementDate**|DateTime|See Excel\.|
+||**MaturityDate**|DateTime|See Excel\.|
+||**Frequency**|Double|See Excel\.|
+||**Basis**|[TDayCountBasis](../TDayCountBasis.md)|See Excel\.|
+
+
+## See also
+
+* [CoupNumImpl](../CoupNumImpl/index.md)
+

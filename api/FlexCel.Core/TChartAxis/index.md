@@ -1,0 +1,31 @@
+---
+uid: TChartAxis
+description: TChartAxis
+---
+
+# TChartAxis Class
+
+A class encapsulating the information of an axis
+
+## Syntax
+
+**Namespace:** [FlexCel.Core](../index.md)
+
+<pre><code class="lang-cs hljs">public class TChartAxis</code></pre>
+
+## Constructors
+
+|Name|Description|
+|---|---|
+|[TChartAxis](TChartAxis.md)|Creates a new ChartAxis instance\.<br />|
+
+
+## Properties
+
+|Name|Description|
+|---|---|
+|[CategoryAxis](CategoryAxis.md)|Returns information about the Category Axis \(X\-Axis on a non rotated chart\)\. Note that this might be a [TValueAxis](../TValueAxis/index.md) axis for scatter charts, or a [TCategoryAxis](../TCategoryAxis/index.md) for line or bar charts\.<br />|
+|[Index](_Index.md)|Axis Index\. 0 means primary, 1 secondary\.<br />|
+|[ValueAxis](ValueAxis.md)|Returns information about the Value Axis \(Y\-Axis on a non rotated chart\)\.<br />|
+
+

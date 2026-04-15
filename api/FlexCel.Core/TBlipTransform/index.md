@@ -1,0 +1,41 @@
+---
+uid: TBlipTransform
+description: TBlipTransform
+---
+
+# TBlipTransform Class
+
+Represents a simple transformation applied to an image\. You should use the descendants of this class, not this class directly\.
+
+
+## Syntax
+
+**Namespace:** [FlexCel.Core](../index.md)
+
+<pre><code class="lang-cs hljs">public abstract class TBlipTransform</code></pre>
+
+## Constructors
+
+|Name|Description|
+|---|---|
+|[TBlipTransform](TBlipTransform.md)|Internal method\.<br />|
+
+
+## Methods
+
+|Name|Description|
+|---|---|
+|[Clone](Clone.md)|Creates a deep copy of the object\.<br />|
+|[CompareStrings](CompareStrings.md)|Compares 2 strings\.<br />|
+|[CompareTo](CompareTo.md)|Compares two instances\.<br />|
+|[Equals](Equals.md)|Returns true if both objects have the same contents\.<br />|
+|[GetHashCode](GetHashCode.md)|Returns the hashcode of the object\.<br />|
+
+
+## Properties
+
+|Name|Description|
+|---|---|
+|[TransformType](TransformType.md)|The type of transformation\.<br />|
+
+

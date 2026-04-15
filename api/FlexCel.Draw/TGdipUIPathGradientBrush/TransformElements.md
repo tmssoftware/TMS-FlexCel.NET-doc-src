@@ -1,0 +1,20 @@
+---
+uid: TGdipUIPathGradientBrush.TransformElements
+description: TGdipUIPathGradientBrush.TransformElements
+---
+
+# TGdipUIPathGradientBrush\.TransformElements Property
+
+Transform matrix\.
+
+
+## Syntax
+
+**Namespace:** [FlexCel.Draw](../index.md)
+
+<pre><code class="lang-cs hljs">public override Double[] TransformElements { get; }</code></pre>
+
+## See also
+
+* [TGdipUIPathGradientBrush](../TGdipUIPathGradientBrush/index.md)
+

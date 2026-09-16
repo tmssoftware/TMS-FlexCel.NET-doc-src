@@ -365,28 +365,49 @@ As it is an important accessibility feature, since FlexCel 6.5 files are tagged 
 
 > [!Important]
 > 
-> Tagged pdfs can be much bigger than normal ones, so this might be a reason to turn tagging off. If your files are big, try saving with and without tagging to compare the sizes; then decide if tagging is worth. For small documents, tagging should be kept on.
+> Tagged PDFs can be much bigger than normal ones, so this might be a reason to turn tagging off. If your files are big, try saving with and without tagging to compare the sizes; then decide if tagging is worth. For small documents, tagging should be kept on.
 
 
 ## Creating PDF/A files
 
-PDF/A files are files designed specifically for archiving. FlexCel has full support for the variations of the standard: **PDF/A1a**, **PDF/A1b**, **PDF/A2a**, **PDF/A2b**, **PDF/A3a** and **PDF/A3b**.
+PDF/A files are files designed specifically for archiving. FlexCel has full support for the variations of the standard: **PDF/A1a**, **PDF/A1b**, **PDF/A2a**, **PDF/A2b**, **PDF/A2u**, **PDF/A3a**, **PDF/A3b**, **PDF/A3u**, **PDF/A4** and **PDF/A4f**.
 
-If you need to choose a version, we would recommend PDF/A2 or PDF/A3. PDF/A1 is a little too restrictive, and lacks some features that FlexCel could use to generate better files: It doesn’t support transparency and it doesn’t allow compressing the tags in the document. Due to the lack of transparency, if you have any transparent image in your file it might look wrong. Due to the lack of tag compression, files will be much bigger than PDF/A2.
+If you need to choose a version, at this moment we would recommend PDF/A2 or PDF/A3. PDF/A1 is a little too restrictive, and lacks some features that FlexCel could use to generate better files: It doesn’t support transparency and it doesn’t allow compressing the tags in the document. Due to the lack of transparency, if you have any transparent image in your file it might look wrong. Due to the lack of tag compression, files will be much bigger than PDF/A2. On the other side, at the time of this writing, PDF/A4 isn't widely adopted, and doesn't provide a lot of advantages over PDF/A2 and 3. 
 
-In order to create PDFA files, you need to set PdfWriter or FlexCelPdfExport property **[FlexCelPdfExport.PdfType](~/api/FlexCel.Render/FlexCelPdfExport/PdfType.md)** to the correct version. For example:
+In order to create PDF/A files, you need to set PdfWriter or FlexCelPdfExport property **[FlexCelPdfExport.PdfType](~/api/FlexCel.Render/FlexCelPdfExport/PdfType.md)** to the correct version. For example:
 
 pdf.[PdfType](~/api/FlexCel.Render/FlexCelPdfExport//PdfType.md) = [TPdfType](~/api/FlexCel.Pdf/TPdfType.md).PDFA1
 
-Then you need to choose if you want to generate “a” (PDF/A1**a**, PDF/A2**a**, PDF/A3**a**) or “b” (PDF/A1**b**, PDF/A2**b**, PDF/A3**b**) files. “a” files are the most complete, and they require you to tag the file. "b" files don't require tagging, so they can be smaller if the documents have a lot of pages.
+### PDF/A1, 2, and 3: 
+You need to choose if you want to generate “a” (PDF/A1**a**, PDF/A2**a**, PDF/A3**a**) or “b” (PDF/A1**b**, PDF/A2**b**, PDF/A3**b**) files. “a” files are the most complete, and they require you to tag the file. "b" files don't require tagging, so they can be smaller if the documents have a lot of pages. 
 
 When using FlexCelPdfExport, you would just set the correct option by changing the **[FlexCelPdfExport.TagMode](~/api/FlexCel.Render/FlexCelPdfExport/TagMode.md)** property:
 
 pdf.[TagMode](~/api/FlexCel.Render/FlexCelPdfExport//TagMode.md) = [TTagMode](~/api/FlexCel.Pdf/TTagMode.md).None; //Generates “b” files
 
-As the TagMode is Full by default, FlexCel by default generates “a” files.
+As the TagMode is `Full` by default, FlexCel by default generates “a” files.
 
 When using [PdfWriter](~/api/FlexCel.Pdf/PdfWriter/index.md), you need to manually tag the files, as FlexCel can’t know the structure from the drawing commands. You need to use the methods [PdfWriter.TagContentBegin](~/api/FlexCel.Pdf/PdfWriter/TagContentBegin.md) and [PdfWriter.TagContentEnd](~/api/FlexCel.Pdf/PdfWriter/TagContentEnd.md) to specify the blocks of text you want to tag, and then set the TagActions property to specify how that tagged content relates to the structure of the file. Tagging in PdfWriter is an advanced topic outside the scope of this document. Due to the way PdfWriter is designed, it won’t keep tags in memory and you need to write them directly to the file as you are creating it.
+
+> [!Note]
+> 
+> FlexCel can also generate **PDF/A2u** and **PDF/A3u** files, but those are identical to the **b** variants, except for the identifier in the generated file that will say it is a **u** file. The b variants FlexCel generates are also valid u variants. To make the files identify as u instead of b, set the property [FlexCelPdfExport.PdfSubType](~/api/FlexCel.Render/FlexCelPdfExport/PdfSubType.md) to **TPdfSubType.PDFA2_or_A3u**
+
+
+### PDF/A4
+
+PDF/A4 gets rid of the **a**, **b** and **u** variants in the previous PDF/A releases. But it introduces two new variants: **f** and **e**.
+
+* **e** is used for engineering, and none of the things that it adds apply to exporting, so we don't generate **e** files specifically. Still, any PDF/A4 file is also a PDF/A4e file.
+
+* **f** is used to embed files which are not PDF/As themselves. In a way, the difference between PDF/A4 and PDF/A4f is the same as the one between PDF/A2 and PDF/A3. FlexCel will automatically generate PDF/A4f files if you embed files in your PDF, or plain PDF/A4 files otherwise.
+
+> [!Note]
+> 
+> The automatic switch that FlexCel does between PDF/A4 and PDF/A4f when you embed a file means that if you embed a PDF/A file inside your PDF, the generated PDF will be PDF/A4f instead of plain PDF/A4. 
+> 
+> This is not incorrect, but you might also set the file to be a plain PDF/A4 if all embeds are PDF/A. If you want to do so, you can set [FlexCelPdfExport.PdfSubType](~/api/FlexCel.Render/FlexCelPdfExport/PdfSubType.md) to **PDFA4Only**. In that case, FlexCel will just set the file to PDF/A4. **It won't check that the embedded files are PDF/A or not, so it is up to you to ensure the files are correct**  
+
 
 ## Signing PDF Files
 
